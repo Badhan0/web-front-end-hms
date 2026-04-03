@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-blue: #23408E;
+  --color-healing-teal: #ADC2BF;
+  --color-soft-ivory: #F5F5F5;
+  --color-signal-red: #ED1B24;
+
+  --animate-fade-in-up: fadeInUp 0.8s ease-out forwards;
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+:root {
+  --background: #F5F5F5;
+  --foreground: #23408E;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
